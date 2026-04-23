@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📋 Minhas Tarefas</h1>
+            <p class="subtitle">Gerencie suas atividades de forma simples</p>
+        </header>
+
+        <main>
+            <!-- Formulário de adicionar tarefa -->
+            <div class="form-container">
+                <div class="input-group">
+                    <input 
+                        type="text" 
+                        id="titulo" 
+                        placeholder="Título da tarefa..."
+                        class="input-tarefa"
+                    >
+                    <input 
+                        type="text" 
+                        id="descricao" 
+                        placeholder="Descrição (opcional)..."
+                        class="input-descricao"
+                    >
+                    <button id="btnAdicionar" class="btn btn-adicionar">
+                        ➕ Adicionar
+                    </button>
+                </div>
+                <div id="mensagemStatus" class="mensagem-status"></div>
+            </div>
+
+            <!-- Seção de filtros -->
+            <div class="filtros">
+                <button class="btn-filtro ativo" data-filtro="todas">
+                    Todas (Carregando...)
+                </button>
+                <button class="btn-filtro" data-filtro="pendentes">
+                    Pendentes (0)
+                </button>
+                <button class="btn-filtro" data-filtro="concluidas">
+                    Concluídas (0)
+                </button>
+            </div>
+
+            <!-- Lista de tarefas -->
+            <div id="listaTarefas" class="lista-tarefas">
+                <div class="carregando">
+                    ⏳ Carregando tarefas...
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Desenvolvido com ❤️ para aprender JavaScript, Node.js e Prisma</p>
+        </footer>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

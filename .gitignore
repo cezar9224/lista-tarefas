@@ -1,0 +1,34 @@
+# Dependências
+node_modules/
+*.pnp
+.pnp.js
+
+# Ambiente
+.env
+.env.local
+.env.*.local
+
+# Prisma
+.prisma/
+
+# Build
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Outros
+.cache/
